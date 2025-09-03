@@ -9,8 +9,10 @@ Equipo de trabajo:
 * Diego Jimenez
 * Alejandro Castelblanco
 
-
 > **SafetyBIM** integra sensores móviles y mapas para reducir la exposición a riesgos en obra mediante alertas y registro de incidentes.
+
+## MockUp
+[Link a Figma](https://www.figma.com/design/mp5G1E7ZQHX7nWbybViwSg/Safety-First?node-id=0-1&t=boR8OzbWvqxRp46s-1)
 
 ## 1. Resumen
 SafetyBIM es una **aplicación móvil** orientada al monitoreo de seguridad en obras que usa sensores de smartphones (posición GPS, acelerómetro, micrófono, cámara) y vistas geoespaciales para detectar y notificar situaciones de riesgo en tiempo real.
